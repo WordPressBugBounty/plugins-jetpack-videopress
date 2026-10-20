@@ -245,6 +245,7 @@ __( "Value must be true, false, or undefined", "jetpack-activity-log" );
 __( "Value must be an array.", "jetpack-activity-log" );
 __( "Every value must be a string.", "jetpack-activity-log" );
 __( "Value must be a valid color.", "jetpack-activity-log" );
+__( "All AI agents", "jetpack-activity-log" );
 __( "Start date", "jetpack-activity-log" );
 __( "End date", "jetpack-activity-log" );
 __( "Last 12 months", "jetpack-activity-log" );
@@ -263,10 +264,11 @@ __( "Select a date range", "jetpack-activity-log" );
 __( "Date range: %s.", "jetpack-activity-log" );
 /* translators: %s: date range label */
 __( "Date range: %s. Activate to open calendar.", "jetpack-activity-log" );
+__( "Upgrade plan", "jetpack-activity-log" );
 __( "Track every action with activity logs", "jetpack-activity-log" );
 __( "Debug issues faster with insights from a comprehensive audit log of all your site events.", "jetpack-activity-log" );
+__( "Upgrade to get complete activity history for the last 30 days, advanced filtering and date range selection. Available on WordPress.com paid plans.", "jetpack-activity-log" );
 __( "Upgrade to get complete activity history for the last 30 days, advanced filtering and date range selection. Available on the Jetpack Security and Complete plans.", "jetpack-activity-log" );
-__( "Upgrade plan", "jetpack-activity-log" );
 __( "Restore backup", "jetpack-activity-log" );
 /* translators: %s: MCP client name and version */
 __( "via %s (MCP)", "jetpack-activity-log" );

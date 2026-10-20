@@ -177,7 +177,7 @@ __( "Restore Connection", "jetpack-videopress-pkg" );
 __( "Take Action", "jetpack-videopress-pkg" );
 __( "Reconnecting Jetpack…", "jetpack-videopress-pkg" );
 __( "More details follow the field.", "jetpack-videopress-pkg" );
-__( "Breadcrumbs", "jetpack-videopress-pkg" );
+_x( "Breadcrumbs", "aria label", "jetpack-videopress-pkg" );
 __( "This action cannot be undone.", "jetpack-videopress-pkg" );
 __( "Delete video", "jetpack-videopress-pkg" );
 /* translators: %d: number of videos being deleted. */
@@ -211,6 +211,7 @@ __( "Save", "jetpack-videopress-pkg" );
 __( "More actions", "jetpack-videopress-pkg" );
 __( "Manage subtitles", "jetpack-videopress-pkg" );
 __( "Download file", "jetpack-videopress-pkg" );
+__( "Conversion failed. Delete this video and upload it again.", "jetpack-videopress-pkg" );
 __( "Site default", "jetpack-videopress-pkg" );
 __( "Public", "jetpack-videopress-pkg" );
 __( "Private", "jetpack-videopress-pkg" );
