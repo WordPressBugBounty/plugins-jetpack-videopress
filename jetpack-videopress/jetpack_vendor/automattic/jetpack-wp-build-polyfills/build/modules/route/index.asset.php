@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array('react', 'react-dom', 'react-jsx-runtime', 'wp-private-apis'), 'version' => '69dcb7fe2288252d', 'package_version' => '0.23.0');
+<?php return array('dependencies' => array('react', 'react-dom', 'react-jsx-runtime', 'wp-private-apis'), 'version' => '4d7c61db9e84d4fe', 'package_version' => '0.25.0');

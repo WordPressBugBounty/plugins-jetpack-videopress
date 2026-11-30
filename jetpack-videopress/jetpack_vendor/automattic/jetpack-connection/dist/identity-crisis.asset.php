@@ -7,8 +7,7 @@
 		'wp-data',
 		'wp-element',
 		'wp-i18n',
-		'wp-polyfill',
 		'wp-url'
 	),
-	'version' => '26dd27759b6565b50c33'
+	'version' => '6cd43e67cd170a2811b9'
 );

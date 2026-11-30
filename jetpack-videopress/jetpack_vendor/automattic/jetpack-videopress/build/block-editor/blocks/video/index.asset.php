@@ -4,6 +4,7 @@
 		'jetpack-script-data',
 		'jetpack-shared-stores',
 		'react',
+		'react-dom',
 		'react-jsx-runtime',
 		'wp-a11y',
 		'wp-api-fetch',
@@ -24,10 +25,9 @@
 		'wp-jp-i18n-loader',
 		'wp-notices',
 		'wp-plugins',
-		'wp-polyfill',
 		'wp-primitives',
 		'wp-theme',
 		'wp-url'
 	),
-	'version' => '6355bc83b4bd08c72880'
+	'version' => '4cb8364157b06ef7bf0c'
 );

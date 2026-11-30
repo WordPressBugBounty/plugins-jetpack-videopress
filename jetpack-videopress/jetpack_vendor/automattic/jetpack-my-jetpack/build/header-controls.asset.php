@@ -13,8 +13,7 @@
 		'wp-date',
 		'wp-element',
 		'wp-i18n',
-		'wp-polyfill',
 		'wp-primitives'
 	),
-	'version' => '99efc928d4ab38b4ab6c'
+	'version' => 'c6da6704360dc5cb7440'
 );

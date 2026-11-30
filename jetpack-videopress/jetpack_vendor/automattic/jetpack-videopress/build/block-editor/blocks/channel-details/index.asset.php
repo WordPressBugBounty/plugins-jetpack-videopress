@@ -9,9 +9,8 @@
 		'wp-components',
 		'wp-element',
 		'wp-i18n',
-		'wp-polyfill',
 		'wp-primitives',
 		'wp-url'
 	),
-	'version' => 'efccb8602756107d0ac6'
+	'version' => '3187f1e253411a91cae9'
 );

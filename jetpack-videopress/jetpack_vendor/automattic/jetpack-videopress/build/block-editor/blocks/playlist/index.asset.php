@@ -11,9 +11,8 @@
 		'wp-escape-html',
 		'wp-html-entities',
 		'wp-i18n',
-		'wp-polyfill',
 		'wp-primitives',
 		'wp-url'
 	),
-	'version' => 'd73c662130736f907514'
+	'version' => '4e7614e5f2ca20fdbf17'
 );

@@ -5,6 +5,107 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.64.0] - 2026-11-30
+### Added
+- Dashboard: Show a notice on every tab while only logged-in users can play your videos. [#55392]
+
+### Changed
+- Admin shell: Decide whether the dashboard joins the shell with the same check that registers its page. [#55310]
+- Admin shell: Open VideoPress on WordPress.com Simple sites from the Jetpack menu without a page load. [#55523]
+- Admin shell: Pass the dashboard page data through the shell member `data` key. [#55309]
+- Library: Always show the Upload to VideoPress button on local videos, in both grid and table layouts. [#55394]
+
+### Fixed
+- Dashboard: Offer an unused license in the free-plan notice instead of a second, separate license banner. [#55397]
+- Dashboard: Tell an administrator whose own WordPress.com account is not connected that only their account is missing, instead of asking them to set up VideoPress. [#55393]
+- Play private videos in block templates on views without a post, such as a 404 page. [#55496]
+- Video block: Keep the post from being saved or published while a video is still uploading, so the video is not lost. [#55492]
+
+## [0.63.1] - 2026-11-23
+### Changed
+- Admin shell: Record the page view again when the shell shows the VideoPress page again. [#55078]
+- Dashboard: Load the media library when a thumbnail upload opens it, instead of on every page load. [#55121]
+- Dashboard: Show portrait videos in a tall player on the video details page instead of a small letterboxed one. [#55298]
+- Dashboard: Skip the library count requests the Library page can answer without them. [#55210]
+- Dashboard: Tell free-plan users on the Overview tab that they have used their one video, not that one upload is allowed. [#55247]
+- Update dependencies. [#55058]
+
+### Fixed
+- Admin shell: Don't ask a second time about unsaved edits when the shell already asked before loading the page. [#55111]
+- Channel: Only match and quote private videos' transcripts in playlist searches for site members. [#55157]
+- Dashboard: Match the "Record a video" button height to the upload buttons beside it. [#55081]
+- Media Library: Delete selected VideoPress videos a few at a time, with progress and per-item errors, and stop reporting a video as deleted when WordPress.com did not confirm it. [#55197]
+- Private videos: Apply the post's password check to video access. [#55287]
+- Video block: Validate preview-on-hover timing values so incomplete block attributes no longer emit PHP warnings or invalid player data. [#55198]
+
+## [0.63.0] - 2026-11-16
+### Added
+- Channels: Find videos by words spoken in them, show the matching passage with its time, and open the video at that moment. [#54642]
+- Join the admin shell, so switching to and from other Jetpack dashboards skips the page load when the admin shell flag is on. [#54768]
+- Keep a searchable transcript of each channel video from its edited or VideoPress caption track, rebuilt when tracks change, and add a transcript REST route. [#54641]
+- Register the video single-report page on the Premium Analytics dashboard. [#54185]
+
+### Changed
+- Admin shell: Declare the page title and subtitle shown while the dashboard opens, when the admin shell flag is on. [#54945]
+- Dashboard: Switch the Library and Playlists between grid and table in one click. [#54990]
+- Latest Videos Playlist: Style the search, sort and length controls and pagination like the playlist, with the theme's font and button styles. [#54738]
+- Update package dependencies. [#54703]
+
+### Fixed
+- Dashboard: Ask before the Jetpack admin shell opens VideoPress at another screen while a video, trim, chapter or playlist edit is unsaved, and keep the trim and chapter editors from asking while another dashboard is on screen. [#54951]
+- Dashboard: Show an error when a video details or privacy change is not saved, instead of reporting success. [#54929]
+- Playlists: Load the Playlists tab on WordPress.com sites, where it showed "We couldn't load your playlists." [#54894]
+
+## [0.62.0] - 2026-11-09
+### Added
+- Dashboard: Add a Playlists tab to create, edit, publish and delete video playlists, with every Video Playlist block setting. [#54504]
+
+### Changed
+- Stats dashboard: open the Top videos list tall enough for its ten entries. [#54603]
+- Top videos widget: Take the chart's accessible name from the widget title instead of repeating it. [#54513]
+- Update package dependencies. [#54512]
+- Use the design system progress bar for the upload, processing and storage meters. [#54512]
+- Use the design system tooltip for the upload buttons. [#54512]
+
+### Fixed
+- Recording: Explain camera and microphone errors with steps to fix them, and retry once access is allowed. [#54509]
+- Uploads: Report failures when an upload cannot be initialized. [#54475]
+
+## [0.61.0] - 2026-11-02
+### Added
+- Add camera recording with selectable filters, animated controls, mirrored preview, and trim-and-cut editing before uploading from the dashboard and VideoPress block. [#54233]
+- Analytics: Play the video on its stats report. [#54291]
+
+### Changed
+- Overview: Make the date range picker keyboard-navigable with arrow keys. [#54200]
+- Show the error when connecting from the pricing table fails in a notice above the table, so it no longer pushes the paid plan's button out of line. [#54218]
+- Update package dependencies. [#53869]
+
+### Fixed
+- Stats: Fix incorrect video statistics on sites configured to use HTML query separators. [#54262]
+- Video Playlist and Latest Videos Playlist blocks: Show the first video and a grid of thumbnails linking to the post in newsletter emails. [#54261]
+
+## [0.60.1] - 2026-10-28
+### Changed
+- Update package dependencies. [#54118]
+
+## [0.60.0] - 2026-10-26
+### Added
+- Make the Trim & cut editor available by default. [#54053]
+- Top videos widget: Upload the first video from the widget's empty state and follow it while it processes. [#53887]
+
+### Changed
+- Require widget contract 2.0.0 of the Premium Analytics dashboard. [#53885]
+- Top videos widget: Show the View all link and the CSV download in the card footer. [#53881]
+- Update package dependencies. [#53951]
+
+### Fixed
+- Dashboard: Show why connecting the site failed on the pricing and connect screens. [#53289]
+- Editor: Prevent timeline handles from jumping after releasing a drag outside the timeline. [#54049]
+- Keep the playhead in place when adjusting trim handles. [#54045]
+- Top videos widget: the title, description and help note declared in widget.json reach the translation catalog. [#53850]
+- Video block: Attach newly uploaded videos to the post or page being edited. [#54044]
+
 ## [0.59.0] - 2026-10-20
 ### Added
 - Channel blocks: Show authors a call to action, and optionally visitors a note, while a channel has no videos or playlists. [#53510]
@@ -26,8 +127,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Name the videos and their views above the Top videos list. [#53697]
-- Update package dependencies. [#53004]
-- Update package dependencies. [#53806]
+- Update package dependencies. [#53004] [#53806]
 - Use apply_shortcodes() terminology instead of do_shortcode(). [#53552]
 - Video Playlist: Open this site's video pages in the same tab, and mark the entry of the video being viewed. [#53502]
 
@@ -212,7 +312,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.47.1] - 2026-08-20
 ### Changed
-- Update dependencies. [#49464]
+- Update dependencies.
 
 ## [0.47.0] - 2026-08-19
 ### Added
@@ -513,7 +613,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.35.3] - 2026-03-02
 ### Changed
-- Update dependencies. [#46758]
+- Update dependencies.
 
 ## [0.35.2] - 2026-02-26
 ### Changed
@@ -595,7 +695,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.32.15] - 2025-11-18
 ### Changed
-- Update dependencies. [#45553]
+- Update dependencies.
 
 ## [0.32.14] - 2025-11-17
 ### Changed
@@ -624,11 +724,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.32.8] - 2025-09-29
 ### Changed
-- Update dependencies. [#44736]
+- Update dependencies.
 
 ## [0.32.7] - 2025-09-22
 ### Changed
-- Update dependencies. [#44736]
+- Update dependencies.
 
 ## [0.32.6] - 2025-09-19
 ### Changed
@@ -644,7 +744,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.32.3] - 2025-09-01
 ### Changed
-- Update dependencies. [#44736]
+- Update dependencies.
 
 ## [0.32.2] - 2025-08-25
 ### Changed
@@ -702,7 +802,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.30.1] - 2025-06-24
 ### Changed
-- Update dependencies. [#43885]
+- Update dependencies.
 
 ## [0.30.0] - 2025-06-23
 ### Changed
@@ -837,7 +937,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.25.11] - 2025-02-11
 ### Changed
-- Update dependencies. [#39855]
+- Update dependencies.
 
 ## [0.25.10] - 2025-02-10
 ### Changed
@@ -887,7 +987,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.25.2] - 2024-11-26
 ### Changed
-- Update dependencies. [#39855]
+- Update dependencies.
 
 ## [0.25.1] - 2024-11-25
 ### Changed
@@ -946,7 +1046,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.24.9] - 2024-09-23
 ### Changed
-- Update dependencies. [#38595]
+- Update dependencies.
 
 ## [0.24.8] - 2024-09-16
 ### Changed
@@ -2369,6 +2469,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Created empty package [#24952]
 
+[0.64.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.63.1...v0.64.0
+[0.63.1]: https://github.com/Automattic/jetpack-videopress/compare/v0.63.0...v0.63.1
+[0.63.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.62.0...v0.63.0
+[0.62.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.61.0...v0.62.0
+[0.61.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.60.1...v0.61.0
+[0.60.1]: https://github.com/Automattic/jetpack-videopress/compare/v0.60.0...v0.60.1
+[0.60.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.59.0...v0.60.0
 [0.59.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.58.0...v0.59.0
 [0.58.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.57.0...v0.58.0
 [0.57.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.56.0...v0.57.0

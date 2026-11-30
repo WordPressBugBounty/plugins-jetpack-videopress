@@ -10,7 +10,7 @@
  * (Premium Analytics, the standalone WooCommerce Analytics plugin); treat them as a public contract.
  *
  * This module is NOT registered by default. Consumers own its registration,
- * WooCommerce runtime guard, full-sync policy, and any additional Sync data
+ * WooCommerce runtime guard ({@see self::is_woocommerce_supported()}), full-sync policy, and any additional Sync data
  * configuration. The module provides the minimum option and post meta requirements.
  *
  * WooCommerce is a runtime (not composer) dependency. The WC classes
@@ -44,6 +44,22 @@ if ( ! defined( 'ABSPATH' ) ) {
  * WooCommerce Analytics Module class.
  */
 class WooCommerce_Analytics extends Module {
+
+	/**
+	 * Oldest supported WooCommerce: older versions do not store paid and completed dates.
+	 *
+	 * @var string
+	 */
+	private const MIN_WOOCOMMERCE_VERSION = '7.5';
+
+	/**
+	 * Whether the active WooCommerce is one consumers may register this module on.
+	 *
+	 * @return bool
+	 */
+	public static function is_woocommerce_supported(): bool {
+		return defined( 'WC_VERSION' ) && version_compare( WC_VERSION, self::MIN_WOOCOMMERCE_VERSION, '>=' );
+	}
 
 	/**
 	 * Options required by WooCommerce Analytics Sync.
@@ -694,8 +710,9 @@ class WooCommerce_Analytics extends Module {
 			'order_id'           => $order->get_id(),
 			'parent_id'          => $order->get_parent_id(),
 			'date_created'       => self::datetime_to_object( $order->get_date_created() ),
-			'date_paid'          => self::datetime_to_object( $order->get_date_paid() ),
-			'date_completed'     => self::datetime_to_object( $order->get_date_completed() ),
+			// The `get_date_paid()` and `get_date_completed()` methods were moved to WC_Abstract_Order in Woo 7.5, so refunds only have them after that point. We set the values later for refunds anyway.
+			'date_paid'          => $order instanceof WC_Order ? self::datetime_to_object( $order->get_date_paid() ) : null,
+			'date_completed'     => $order instanceof WC_Order ? self::datetime_to_object( $order->get_date_completed() ) : null,
 			'num_items_sold'     => self::get_num_items_sold( $order ),
 			'total_sales'        => $order->get_total(),
 			'tax_total'          => $order->get_total_tax(),
@@ -1386,7 +1403,7 @@ class WooCommerce_Analytics extends Module {
 			$wc_datetime = new WC_DateTime( $wc_datetime, self::get_site_datetimezone() );
 		}
 
-		if ( is_a( $wc_datetime, 'WC_DateTime' ) ) {
+		if ( $wc_datetime instanceof \WC_DateTime ) {
 			$wc_datetime->setTimezone( self::get_site_datetimezone() );
 			$date_properties = (array) $wc_datetime;
 

@@ -8,8 +8,7 @@
 		'wp-components',
 		'wp-element',
 		'wp-i18n',
-		'wp-polyfill',
 		'wp-url'
 	),
-	'version' => 'bf50767f906b38a38b2c'
+	'version' => '28f535a47f08156408ed'
 );

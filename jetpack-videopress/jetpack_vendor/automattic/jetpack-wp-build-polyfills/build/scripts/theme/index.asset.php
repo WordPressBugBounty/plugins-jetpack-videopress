@@ -4,8 +4,7 @@
 		'wp-compose',
 		'wp-deprecated',
 		'wp-element',
-		'wp-polyfill',
 		'wp-private-apis'
 	),
-	'version' => 'e08321f6f0d9239b81c8'
+	'version' => '639b0fa5f905093af796'
 );

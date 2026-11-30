@@ -5,13 +5,14 @@
 		'react-jsx-runtime',
 		'wp-a11y',
 		'wp-components',
+		'wp-compose',
 		'wp-data',
 		'wp-date',
 		'wp-element',
+		'wp-html-entities',
 		'wp-i18n',
-		'wp-polyfill',
 		'wp-primitives',
 		'wp-url'
 	),
-	'version' => '862d1b6bdbfcba324902'
+	'version' => 'b025d221cd3bf23cc093'
 );
