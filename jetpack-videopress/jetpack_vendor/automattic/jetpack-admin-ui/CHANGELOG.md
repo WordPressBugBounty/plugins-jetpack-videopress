@@ -5,6 +5,29 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.18.0] - 2026-12-10
+### Changed
+- Remove design token fallback for WordPress <7.1. [#55960]
+
+### Fixed
+- Admin shell: Make sure screen readers hear the page title, and focus reaches the heading, after going back from a page with a dialog open. [#55599]
+
+## [0.17.2] - 2026-12-04
+### Changed
+- Update dependencies.
+
+## [0.17.1] - 2026-12-02
+### Changed
+- Update dependencies.
+
+## [0.17.0] - 2026-12-01
+### Changed
+- Admin shell: Switch between Jetpack dashboards without a page load by default. Add `?jetpack_admin_shell=0` to a URL to turn it off for that page load. [#55406]
+- Update package dependencies. [#55595]
+
+### Fixed
+- Admin shell: Keep showing a dashboard's loading header and progress bar when you leave it and come back before it opens. [#55607]
+
 ## [0.16.0] - 2026-11-30
 ### Added
 - Admin shell: Add an optional member `data` key for the page data a guest dashboard needs. [#55309]
@@ -505,6 +528,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - Fixing menu visibility issues.
 
+[0.18.0]: https://github.com/Automattic/jetpack-admin-ui/compare/0.17.2...0.18.0
+[0.17.2]: https://github.com/Automattic/jetpack-admin-ui/compare/0.17.1...0.17.2
+[0.17.1]: https://github.com/Automattic/jetpack-admin-ui/compare/0.17.0...0.17.1
+[0.17.0]: https://github.com/Automattic/jetpack-admin-ui/compare/0.16.0...0.17.0
 [0.16.0]: https://github.com/Automattic/jetpack-admin-ui/compare/0.15.0...0.16.0
 [0.15.0]: https://github.com/Automattic/jetpack-admin-ui/compare/0.14.16...0.15.0
 [0.14.16]: https://github.com/Automattic/jetpack-admin-ui/compare/0.14.15...0.14.16
